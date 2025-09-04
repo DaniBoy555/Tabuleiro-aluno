@@ -1,0 +1,38 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.tabuleiro{
+    display: grid;
+    grid-template-columns: repeat(8, 60px);
+    grid-template-rows: repeat(8,60px);
+    border: 4px solid #333;
+}
+.casa{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    font-size: 32px;
+    cursor: pointer;
+    user-select: none;
+}
+
+
+.preta{
+    background: #769656;
+
+}
+.branca { 
+    background: #eeeed2;
+
+}
+.selecione{
+
+    outline: 3px solid red;
+}
